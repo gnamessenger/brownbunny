@@ -94,6 +94,13 @@
   .payback .amt{display:flex;gap:8px;margin:8px 0 4px}
   .payback .amt div{flex:1;background:var(--paper);border-radius:10px;padding:8px 10px;text-align:center;font-size:14px}
   .payback .amt b{display:block;font-size:16px;color:var(--brown)}
+  .payback .amt img{display:block;width:34px;height:auto;margin:2px auto 4px}
+  .payback .both img{width:26px;height:auto;vertical-align:middle;margin:0 1px}
+  .bonus{margin:14px 0 4px;background:var(--espresso);color:var(--cream);border-radius:14px;padding:16px 16px 14px}
+  .bonus .badge{display:inline-block;background:var(--caramel);color:var(--espresso);font-size:12px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:2px 10px}
+  .bonus .big{margin:10px 0 8px;font-size:19px;line-height:1.45;font-weight:900}
+  .bonus .big em{font-style:normal;color:#F0C48E}
+  .bonus .small{margin:0;font-size:13.5px;line-height:1.6;color:#E9DCCB}
   .tags{font-size:13px;color:var(--muted);background:var(--cream);border-radius:10px;padding:10px 12px;margin-top:6px;word-break:break-all}
   .copy{margin-top:8px;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--brown);background:var(--paper);color:var(--brown);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
   .faq dt{font-weight:700;margin:14px 0 4px;color:var(--brown)}
@@ -138,10 +145,10 @@
     <div class="payback">
       <p style="margin:0">퇴실 후 후기를 남겨 주시면 스타벅스 쿠폰으로 감사 인사를 드려요. 하나만 하시면 1잔, 둘 다 하시면 <b>2잔</b>이에요. 별점과 내용은 느끼신 그대로 자유롭게 써 주세요.</p>
       <div class="amt">
-        <div><b>아메리카노 쿠폰</b>네이버 방문자 리뷰</div>
-        <div><b>아메리카노 쿠폰</b>SNS·블로그 후기</div>
+        <div><img src="img/coffee-cup.svg" alt="" width="34" height="43"><b>아메리카노 쿠폰</b>네이버 방문자 리뷰</div>
+        <div><img src="img/coffee-cup.svg" alt="" width="34" height="43"><b>아메리카노 쿠폰</b>SNS·블로그 후기</div>
       </div>
-      <p class="both" style="margin:6px 0 0;text-align:center;font-weight:700;font-size:16px;color:var(--brown)">둘 다 하시면 아메리카노 쿠폰 2잔!</p>
+      <p class="both" style="margin:6px 0 0;text-align:center;font-weight:700;font-size:16px;color:var(--brown)"><img src="img/coffee-cup.svg" alt="" width="26" height="33"><img src="img/coffee-cup.svg" alt="" width="26" height="33"> 둘 다 하시면 아메리카노 쿠폰 2잔!</p>
       <p style="margin:8px 0 0">후기 캡처를 <b>문자(<a href="sms:01095649810">010-9564-9810</a>)</b> 또는 네이버 톡톡으로 보내 주시면 확인하고 쿠폰을 보내 드려요. 쿠폰 받으실 휴대폰 번호가 문자 보내신 번호와 다르면 함께 적어 주세요.</p>
     </div>
     <h3>참여 방법</h3>
@@ -149,8 +156,12 @@
       <li><b>방문자 리뷰</b> → 스타벅스 아메리카노 쿠폰: 네이버 예약 또는 스페이스클라우드에 사진 리뷰 (사진 3장 + 5줄 이상)</li>
       <li><b>SNS·블로그 후기</b> → 스타벅스 아메리카노 쿠폰: 인스타그램, 맘카페 또는 네이버 블로그 (사진 5장 + 5줄 이상 + 네이버 지도 첨부)</li>
       <li><b>둘 다 하시면</b> → 스타벅스 아메리카노 쿠폰 2잔</li>
-      <li><b>홍보대사 보너스</b>: 쿠폰과 별개로, 블로그 후기가 네이버에서 '동탄 파티룸'으로 검색했을 때 블로그 탭 첫 화면(10위 안)에 보이면, 그 화면 캡처를 보내 주세요. 평일 낮 패키지 1회 무료 이용권을 드려요. (1인 1회 · 글 올린 뒤 30일 안 캡처)</li>
     </ul>
+    <div class="bonus">
+      <span class="badge">홍보대사 보너스</span>
+      <p class="big">블로그 후기가 '동탄 파티룸' 첫 화면에 뜨면 → <em>평일 낮 패키지 무료 이용권</em></p>
+      <p class="small">쿠폰과 별개로, 블로그 후기가 네이버에서 '동탄 파티룸'으로 검색했을 때 블로그 탭 첫 화면(10위 안)에 보이면, 그 화면 캡처를 보내 주세요. 평일 낮 패키지 1회 무료 이용권을 드려요. (1인 1회 · 글 올린 뒤 30일 안 캡처)</p>
+    </div>
     <h3>네이버 예약 리뷰 쓰는 법 (휴대폰)</h3>
     <ol style="margin:0;padding-left:20px">
       <li>네이버 앱 → 오른쪽 위 프로필(MY)</li>
